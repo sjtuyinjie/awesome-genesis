@@ -38,12 +38,19 @@ Contributions welcome! Please open an issue or PR to add more resources.
 
 ---
 
-## 📎 Related Resources
-
-* [Genesis Docs](https://genesis-embodied-ai.github.io/)
-* [Legged Gym (IsaacGym baseline)](https://github.com/leggedrobotics/legged_gym)
-
 ---
+
+## ⭐ Related awesome lists
+- [awesome-isaac-gym](https://github.com/wangcongrobot/awesome-isaac-gym)  
+- [awesome-wheel-slam](https://github.com/sjtuyinjie/awesome-wheel-slam)  
+- [awesome-LiDAR-Visual-SLAM](https://github.com/sjtuyinjie/awesome-LiDAR-Visual-SLAM)  
+- [awesome-LiDAR-Camera-Calibration](https://github.com/Deephome/Awesome-LiDAR-Camera-Calibration)  
+- [awesome-SLAM](https://github.com/SilenceOverflow/Awesome-SLAM)  
+- [awesome-SLAM-datasets](https://github.com/youngguncho/awesome-slam-datasets)  
+- [Awesome-Implicit-NeRF-Robotics](https://github.com/zubair-irshad/Awesome-Implicit-NeRF-Robotics)  
+- [awesome-humanoid-learning](https://github.com/jonyzhang2023/awesome-humanoid-learning)  
+
+
 
 ## License
 
