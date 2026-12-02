@@ -41,6 +41,7 @@ Contributions welcome! Please open an issue or PR to add more resources.
 ---
 
 ## ⭐ Related awesome lists
+- [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai)
 - [awesome-isaac-gym](https://github.com/wangcongrobot/awesome-isaac-gym)  
 - [awesome-wheel-slam](https://github.com/sjtuyinjie/awesome-wheel-slam)  
 - [awesome-LiDAR-Visual-SLAM](https://github.com/sjtuyinjie/awesome-LiDAR-Visual-SLAM)  
